@@ -1,0 +1,4 @@
+
+
+
+FOR %A IN (.gitignore .prettierrc.json .eslintrc.json package.json pnpm-workspace.yaml turbo.json README.md .env.example) DO type nul > "%A"

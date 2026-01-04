@@ -1,0 +1,15 @@
+This single file includes everything:
+
+    ✅ All 20+ tables
+
+    ✅ All RLS policies
+
+    ✅ All functions (30+)
+
+    ✅ All triggers
+
+    ✅ All views
+
+    ✅ Seed data (badges & rewards)
+
+    ✅ Materialized views

@@ -1,0 +1,5 @@
+front end (at the root folder)
+pnpm dev:web
+
+backend (at root folder)
+pnpm dev:api
